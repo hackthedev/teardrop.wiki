@@ -39,7 +39,7 @@ Last of all the two linces setting the Location of `panel_main` and `label1` is 
 ***
 This section will create a unique Devide ID that will be used later if MySQL was set up and configured.
 ```csharp
-string deviceId = new DeviceIdBuilder()
+                string deviceId = new DeviceIdBuilder()
                 .AddMachineName()
                 .AddProcessorId()
                 .AddMotherboardSerialNumber()
