@@ -1,0 +1,1 @@
+Copyright (c) Marcel Schalk - See License File
