@@ -1,4 +1,4 @@
-The method `GetFiles()` is responsible for collecting all Drives that are connected to the machine. For each drive it has found, it will call another method called `ShowAllFoldersUnder()`. 
+The method `GetFiles()` is responsible for collecting all Drives that are connected to the machine. For each drive it has found, it will call another method called `ShowAllFoldersUnder()`. `write()` is a simple method to pass text into the TextBox Control.
 ```csharp
             try
             {
