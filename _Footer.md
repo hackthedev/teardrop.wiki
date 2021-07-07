@@ -1,1 +1,1 @@
-Copyright (c) Marcel Schalk - <img height="20px" width="20px" src="https://i0.wp.com/decentered.co.uk/wp-content/uploads/2019/12/patreon-logo-png-badge-7.png?fit=541%2C540&ssl=1"/> [Shy Devil](https://www.patreon.com/shydevil)
+Copyright (c) Marcel Schalk - [Patreon: Shy Devil](https://www.patreon.com/shydevil)
