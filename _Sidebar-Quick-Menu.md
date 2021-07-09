@@ -1,4 +1,4 @@
-## Quick Menu
+## Navigation
 * [Home](https://github.com/hackthedev/teardrop/wiki/)
 * Code
    * [Form1.cs](https://github.com/hackthedev/teardrop/wiki/Form1.cs-Wiki-Index)
