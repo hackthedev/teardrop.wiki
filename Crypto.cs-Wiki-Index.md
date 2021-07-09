@@ -1,0 +1,5 @@
+* [File Decrypt](https://github.com/hackthedev/teardrop/wiki/Crypto.cs-%7C-FileDecrypt)
+* [File Encrypt](https://github.com/hackthedev/teardrop/wiki/Crypto.cs-%7C-FileEncrypt)
+* [GenerateRandomSalt](https://github.com/hackthedev/teardrop/wiki/Crypto.cs-%7C-GenerateRandomSalt)
+* [GetRandomString](https://github.com/hackthedev/teardrop/wiki/Crypto.cs-%7C-GetRandomString)
+* [ZeroMemory](https://github.com/hackthedev/teardrop/wiki/Crypto.cs-%7C-ZeroMemory)
