@@ -36,7 +36,7 @@ This method is used for encrypting specific directories first and then all other
 
 ```
 
-Where as this code block gets all the other connected drives and creates the message on the drive.
+Where as this code block gets all the other connected drives and creates the [message](https://github.com/hackthedev/teardrop/wiki/Message-File-Creation) on the drive.
 ```csharp
                 // Now Encrypt whole hard drive
                 foreach (var drive in DriveInfo.GetDrives())
