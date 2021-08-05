@@ -14,6 +14,36 @@ This part of Code is responsible for Checking if an encryption key is set. If no
             }
 ```
 ***
+
+This code block will handle the activation and deactivation of the Task-Manager. It can be toggled in the application settings named `disable_taskmgr`
+```csharp
+// If disable_taskmgr is true, disable task manager. else, enable.
+            if (Properties.Settings.Default.disable_taskmgr == true)
+            {
+                try
+                {
+                    DisableTaskManager();
+                }
+                catch (Exception ex)
+                {
+                    Log(ex.Message, "Form1_Load > DisableTaskManager");
+                }
+            }
+            else
+            {
+                try
+                {
+                    EnableTaskManager();
+                }
+                catch (Exception ex)
+                {
+                    Log(ex.Message, "Form1_Load > EnableTaskManager");
+                }
+            }
+```
+***
+
+
 This is some simple styling for `Form1`. It will make the application hide from the Taskbar, removes the Form Border (if shown for any reason), will nmot show any icon and is always on top of all Application (in most cases).
 
 The `timer1` will move the mouse to the center of the screen. Optionaly every time the mouse is moved you can enable it to also make a mouse click. This can be used as a work around for "disabling" the windows key and some other features like `ALT + TAB`.
