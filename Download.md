@@ -1,0 +1,1 @@
+If you want to download the latest, tested release, you should only download one of the releases [here](https://github.com/hackthedev/teardrop/releases). Directly downloaded versions of the repository might contain bugs and in-progress work and therefore might be incomplete or unstable until the next release.
