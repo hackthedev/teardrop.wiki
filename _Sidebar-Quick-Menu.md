@@ -5,3 +5,4 @@
    * [Crypto.cs](https://github.com/hackthedev/teardrop/wiki/Crypto.cs-Wiki-Index)
 * General
    * [Additional Documentation](https://github.com/hackthedev/teardrop/wiki/Additional-Documentation-Wiki-Index)
+   * [Download Info](https://github.com/hackthedev/teardrop/wiki/Download)
