@@ -1,1 +1,1 @@
-[Which version should i use/download](#)
+[Which version should i use/download](https://github.com/hackthedev/teardrop/wiki/Choosing-the-right-version)
